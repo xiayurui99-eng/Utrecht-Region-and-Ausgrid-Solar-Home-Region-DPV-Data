@@ -1,0 +1,476 @@
+unique_id,dataset,building_id,latitude,longitude,location_id,location,timezone,freq,dc_capacity,ac_capacity,tilt,azimuth
+6f8872976c8fe471,Utrecht,ID001,52.03,5.17,u15xvxu8twzr,"Utrecht, NL",Europe/Amsterdam,15T,2.711,2.67,42.0,150.0
+5aa2ce692360ec76,Utrecht,ID002,51.97,5.33,u15z9kc5nn0j,"Utrecht, NL",Europe/Amsterdam,15T,1.902,2.0,30.0,170.0
+bc2963b70fa99ae5,Utrecht,ID003,52.11,5.13,u178kwrdc8j4,"Utrecht, NL",Europe/Amsterdam,15T,2.503,2.25,40.0,203.0
+e6e9ca9bda5ea7b0,Utrecht,ID004,52.1,5.12,u178ks822xut,"Utrecht, NL",Europe/Amsterdam,15T,2.087,2.03,35.0,190.0
+85cd9f684a271939,Utrecht,ID005,52.07,5.13,u178hxp99xt0,"Utrecht, NL",Europe/Amsterdam,15T,2.413,2.5,15.0,180.0
+3d96c1c9ac707489,Utrecht,ID006,52.09,5.06,u17874sw4xc3,"Utrecht, NL",Europe/Amsterdam,15T,2.33,2.2,17.0,195.0
+e2b4ee4e12f95af2,Utrecht,ID007,52.06,5.13,u178htpx3xmh,"Utrecht, NL",Europe/Amsterdam,15T,0.49,0.5,32.0,180.0
+13e11814ef1fa921,Utrecht,ID008,52.06,5.13,u178htpx3xmh,"Utrecht, NL",Europe/Amsterdam,15T,0.507,0.51,32.0,180.0
+6d93f912e8840490,Utrecht,ID009,52.08,5.14,u178kbygfxtv,"Utrecht, NL",Europe/Amsterdam,15T,2.346,2.02,45.0,176.0
+8aadae8b9b83d6ae,Utrecht,ID010,52.04,5.18,u178jcefyxpg,"Utrecht, NL",Europe/Amsterdam,15T,1.864,1.75,40.0,215.0
+cf58133c6740da1a,Utrecht,ID011,52.03,5.17,u15xvxu8twzr,"Utrecht, NL",Europe/Amsterdam,15T,3.449,2.82,33.0,269.0
+6d69e8a0a299813f,Utrecht,ID012,52.07,5.2,u178nr498z90,"Utrecht, NL",Europe/Amsterdam,15T,1.403,1.22,41.0,160.0
+f9221aab566d3d20,Utrecht,ID013,52.06,5.13,u178htpx3xmh,"Utrecht, NL",Europe/Amsterdam,15T,2.114,2.025,40.0,195.0
+5d50a0d39dfc178c,Utrecht,ID014,52.07,5.19,u178np51xz82,"Utrecht, NL",Europe/Amsterdam,15T,1.738,1.61,40.0,150.0
+0b9df57a9433afa4,Utrecht,ID015,52.01,5.18,u15xvu5unwxy,"Utrecht, NL",Europe/Amsterdam,15T,2.872,2.54,50.0,140.0
+f6ad9455e7f7f5ee,Utrecht,ID016,52.09,5.1,u178k49wnxg9,"Utrecht, NL",Europe/Amsterdam,15T,0.434,0.5,20.0,180.0
+bb795dfe98ef669b,Utrecht,ID017,52.1,5.13,u178ksx83xvj,"Utrecht, NL",Europe/Amsterdam,15T,0.421,0.5,35.0,185.0
+86e7b1a39cde7ffc,Utrecht,ID018,52.08,5.06,u17870uefx9m,"Utrecht, NL",Europe/Amsterdam,15T,0.642,0.62,25.0,190.0
+38eedb65d89f93f5,Utrecht,ID019,52.12,5.11,u178s20vp8hn,"Utrecht, NL",Europe/Amsterdam,15T,1.898,1.62,29.0,128.0
+52782cdecbc42275,Utrecht,ID020,52.08,5.09,u1787bf7vxej,"Utrecht, NL",Europe/Amsterdam,15T,2.025,2.31,40.0,250.0
+254f4a3164c7a1b9,Utrecht,ID021,52.07,5.14,u178hzncdxtb,"Utrecht, NL",Europe/Amsterdam,15T,2.921,2.66,25.0,165.0
+085f1228fd0f1585,Utrecht,ID022,52.1,5.14,u178kuwb6xvv,"Utrecht, NL",Europe/Amsterdam,15T,1.332,1.51,35.0,193.0
+556a3e93650a347e,Utrecht,ID023,51.98,4.93,u15x8ntvmq63,"Utrecht, NL",Europe/Amsterdam,15T,2.592,3.1,30.0,160.0
+dc9be299aee0d8f6,Utrecht,ID024,52.09,5.1,u178k49wnxg9,"Utrecht, NL",Europe/Amsterdam,15T,0.44,0.5,25.0,230.0
+f8f956b00e430b3e,Utrecht,ID025,52.04,5.15,u178j1w4gxn7,"Utrecht, NL",Europe/Amsterdam,15T,0.45,0.56,25.0,205.0
+cd94da1168902ad1,Utrecht,ID026,52.07,5.13,u178hxp99xt0,"Utrecht, NL",Europe/Amsterdam,15T,0.447,0.54,25.0,180.0
+afbca5b28e093065,Utrecht,ID027,52.1,5.04,u1786sw02xbm,"Utrecht, NL",Europe/Amsterdam,15T,4.344,4.98,24.5,185.0
+f6fdbaebc24a4999,Utrecht,ID028,52.1,5.22,u178qu906zfj,"Utrecht, NL",Europe/Amsterdam,15T,1.812,1.75,15.0,167.0
+37df2854b781844f,Utrecht,ID029,52.08,5.21,u178q8cgcz9t,"Utrecht, NL",Europe/Amsterdam,15T,0.811,0.975,25.0,170.0
+40953dd7da62ff76,Utrecht,ID030,52.09,5.05,u1786ftq1xbc,"Utrecht, NL",Europe/Amsterdam,15T,3.93,3.66,22.0,225.0
+867a98b2e6c3c5f3,Utrecht,ID031,52.08,5.09,u1787bf7vxej,"Utrecht, NL",Europe/Amsterdam,15T,1.585,1.63,30.0,168.0
+4b5302eac1370acf,Utrecht,ID032,52.1,5.22,u178qu906zfj,"Utrecht, NL",Europe/Amsterdam,15T,1.821,1.75,15.0,173.0
+b4d820a95a825d99,Utrecht,ID033,52.09,5.1,u178k49wnxg9,"Utrecht, NL",Europe/Amsterdam,15T,1.429,1.71,30.0,175.0
+b01007118091a84e,Utrecht,ID034,52.09,5.09,u1787fdqjxg1,"Utrecht, NL",Europe/Amsterdam,15T,2.48,2.77,42.0,273.0
+25476104024e0a66,Utrecht,ID035,52.17,5.27,u178zcm2rbug,"Utrecht, NL",Europe/Amsterdam,15T,3.244,3.06,32.0,174.0
+b505a2a8deadb8cf,Utrecht,ID036,52.08,5.06,u17870uefx9m,"Utrecht, NL",Europe/Amsterdam,15T,3.845,3.66,15.0,183.0
+6ae7f92b755d4cab,Utrecht,ID037,52.29,4.91,u173rxp7763r,"Utrecht, NL",Europe/Amsterdam,15T,2.053,2.2,17.0,285.0
+c1be6251586c8d53,Utrecht,ID038,52.1,5.11,u178kk8brxuj,"Utrecht, NL",Europe/Amsterdam,15T,0.282,0.36,33.0,146.0
+e97a815ef04a21ff,Utrecht,ID039,52.09,5.09,u1787fdqjxg1,"Utrecht, NL",Europe/Amsterdam,15T,2.215,2.55,20.0,210.0
+f79b63e47edfa1b8,Utrecht,ID040,52.11,5.13,u178kwrdc8j4,"Utrecht, NL",Europe/Amsterdam,15T,1.39,1.6,42.0,202.0
+f6f5d79bf1c51f28,Utrecht,ID041,52.06,5.14,u178hvnz6xmu,"Utrecht, NL",Europe/Amsterdam,15T,0.271,0.33,25.0,220.0
+367752c19d39900f,Utrecht,ID042,52.09,5.09,u1787fdqjxg1,"Utrecht, NL",Europe/Amsterdam,15T,2.005,2.05,45.0,153.0
+5fb35a6891499d3d,Utrecht,ID043,52.09,5.13,u178kdxw1xv1,"Utrecht, NL",Europe/Amsterdam,15T,0.879,1.0,55.0,153.0
+834ddc6d3ca3cacf,Utrecht,ID044,52.1,5.14,u178kuwb6xvv,"Utrecht, NL",Europe/Amsterdam,15T,3.611,3.44,15.0,170.0
+b83b51ed41f426a0,Utrecht,ID045,52.1,5.25,u178rkwbmzgt,"Utrecht, NL",Europe/Amsterdam,15T,2.893,3.325,35.0,130.0
+7663873f125e30a0,Utrecht,ID046,52.09,5.1,u178k49wnxg9,"Utrecht, NL",Europe/Amsterdam,15T,1.94,2.16,24.0,135.0
+73c7c90d31796a6f,Utrecht,ID047,52.09,5.09,u1787fdqjxg1,"Utrecht, NL",Europe/Amsterdam,15T,1.934,2.5,20.0,205.0
+625cf9c64dcfe480,Utrecht,ID048,52.09,5.06,u17874sw4xc3,"Utrecht, NL",Europe/Amsterdam,15T,1.318,1.6,45.0,185.0
+261f887fe299ecc7,Utrecht,ID049,52.1,5.08,u1787se0kxft,"Utrecht, NL",Europe/Amsterdam,15T,1.639,1.75,36.0,190.0
+75d3897943c97ca3,Utrecht,ID050,52.08,5.22,u178qbc5fzdj,"Utrecht, NL",Europe/Amsterdam,15T,3.077,2.5,25.0,125.0
+7088d64bbffe1b6c,Utrecht,ID051,52.14,5.38,u17bd7v9e06z,"Utrecht, NL",Europe/Amsterdam,15T,0.374,0.47,42.0,208.0
+e89fd73381d19ea5,Utrecht,ID052,52.09,5.09,u1787fdqjxg1,"Utrecht, NL",Europe/Amsterdam,15T,3.483,3.33,25.0,195.0
+0499281954de34cc,Utrecht,ID053,52.09,5.09,u1787fdqjxg1,"Utrecht, NL",Europe/Amsterdam,15T,1.765,1.74,41.0,187.0
+5d4eabb3ec77afbb,Utrecht,ID054,52.21,4.86,u173n8dcq1qt,"Utrecht, NL",Europe/Amsterdam,15T,3.636,3.96,40.0,193.0
+4a9dd36ee0b5852f,Utrecht,ID055,52.09,5.1,u178k49wnxg9,"Utrecht, NL",Europe/Amsterdam,15T,1.361,1.55,35.0,176.0
+e62638e0f54151af,Utrecht,ID056,52.08,5.02,u17860z7yrxm,"Utrecht, NL",Europe/Amsterdam,15T,2.79,3.28,30.0,185.0
+362e038d8d84486f,Utrecht,ID057,51.98,5.35,u15z9wxv2n31,"Utrecht, NL",Europe/Amsterdam,15T,2.348,2.8,46.0,180.0
+3caa4313cfec2db4,Utrecht,ID058,52.07,4.92,u172pzn9sr9b,"Utrecht, NL",Europe/Amsterdam,15T,1.678,1.6,45.0,135.0
+6e3131c59997fcbd,Utrecht,ID059,52.11,5.15,u178mnq4g8n6,"Utrecht, NL",Europe/Amsterdam,15T,1.843,1.75,15.0,162.0
+7a4bb34cd1707767,Utrecht,ID060,52.18,5.4,u17bfgh4t15b,"Utrecht, NL",Europe/Amsterdam,15T,4.986,5.0,24.0,91.0
+7a7e4d1cf6ac27ba,Utrecht,ID061,52.1,5.13,u178ksx83xvj,"Utrecht, NL",Europe/Amsterdam,15T,1.86,2.15,25.0,197.0
+dce2a1f20ba0c7af,Utrecht,ID062,52.08,5.05,u1786bv7cx8v,"Utrecht, NL",Europe/Amsterdam,15T,2.526,2.85,47.0,129.0
+2f8b924d77545c6e,Utrecht,ID063,52.09,5.15,u178m4wn5xy3,"Utrecht, NL",Europe/Amsterdam,15T,2.291,2.14,40.0,220.0
+54347f8c73f82fee,Utrecht,ID064,52.11,5.18,u178my7fy8pf,"Utrecht, NL",Europe/Amsterdam,15T,0.595,0.49,25.0,206.0
+72bdea5312767956,Utrecht,ID065,52.1,5.13,u178ksx83xvj,"Utrecht, NL",Europe/Amsterdam,15T,1.225,1.21,30.0,177.0
+87d081da663ef803,Utrecht,ID066,52.09,5.14,u178kfwy4xvc,"Utrecht, NL",Europe/Amsterdam,15T,1.693,1.74,60.0,215.0
+44dadfd625108468,Utrecht,ID067,52.1,5.14,u178kuwb6xvv,"Utrecht, NL",Europe/Amsterdam,15T,4.991,3.975,12.0,275.0
+f742e5501e3dcae8,Utrecht,ID068,52.1,5.04,u1786sw02xbm,"Utrecht, NL",Europe/Amsterdam,15T,1.416,1.575,25.0,150.0
+b5e130d69416aa0e,Utrecht,ID069,52.13,5.02,u178d1zrq2r6,"Utrecht, NL",Europe/Amsterdam,15T,0.627,0.49,40.0,137.0
+ab8bb167794ec852,Utrecht,ID070,52.1,5.05,u1786ut23xbv,"Utrecht, NL",Europe/Amsterdam,15T,1.429,1.31,35.0,185.0
+ceeaf5b9b99aee59,Utrecht,ID071,52.12,5.19,u178w05jpb0q,"Utrecht, NL",Europe/Amsterdam,15T,0.373,0.41,25.0,196.0
+071a630f36d2c3f9,Utrecht,ID072,52.11,5.05,u1786ym6c80f,"Utrecht, NL",Europe/Amsterdam,15T,2.027,1.62,15.0,200.0
+6389819ff4e9e7dd,Utrecht,ID073,52.08,5.22,u178qbc5fzdj,"Utrecht, NL",Europe/Amsterdam,15T,2.918,3.25,26.0,220.0
+14b13e370bdbde5c,Utrecht,ID074,52.09,5.13,u178kdxw1xv1,"Utrecht, NL",Europe/Amsterdam,15T,0.456,0.5,25.0,203.0
+0a7e7f3bfa883d45,Utrecht,ID075,52.08,5.13,u178k8zecxtj,"Utrecht, NL",Europe/Amsterdam,15T,4.125,3.97,25.0,193.0
+e3f4e6d2a509eaa3,Utrecht,ID076,52.02,5.1,u15xujcwqwge,"Utrecht, NL",Europe/Amsterdam,15T,2.507,2.9,42.5,100.0
+4c3b0f234c0af477,Utrecht,ID077,52.1,5.05,u1786ut23xbv,"Utrecht, NL",Europe/Amsterdam,15T,3.697,2.95,40.0,223.0
+f00a488a45146504,Utrecht,ID078,52.02,5.43,u15zgtfn2nv7,"Utrecht, NL",Europe/Amsterdam,15T,1.318,1.65,25.0,160.0
+f55f8420837f228e,Utrecht,ID079,52.03,5.35,u15zcxzb8ncp,"Utrecht, NL",Europe/Amsterdam,15T,2.633,2.5,34.0,97.0
+6a60395a559fcabd,Utrecht,ID080,52.09,5.13,u178kdxw1xv1,"Utrecht, NL",Europe/Amsterdam,15T,1.867,2.14,40.0,225.0
+da8038d8d704f85c,Utrecht,ID081,52.02,5.09,u15xgvfqmwg5,"Utrecht, NL",Europe/Amsterdam,15T,1.887,2.2,45.0,173.0
+149be6b92a286663,Utrecht,ID082,52.09,5.1,u178k49wnxg9,"Utrecht, NL",Europe/Amsterdam,15T,1.79,1.78,20.0,180.0
+07aca4a05d570a2b,Utrecht,ID083,52.09,5.24,u178r4xwhzg1,"Utrecht, NL",Europe/Amsterdam,15T,2.4,2.15,35.0,240.0
+9babfa3928d45b6e,Utrecht,ID084,52.21,4.93,u17900tcm36m,"Utrecht, NL",Europe/Amsterdam,15T,4.129,3.52,30.0,162.0
+f6df39681205011e,Utrecht,ID085,52.05,5.24,u178p5rthz70,"Utrecht, NL",Europe/Amsterdam,15T,2.313,2.15,45.0,157.0
+2ab79fbb6f1204d7,Utrecht,ID086,52.11,5.05,u1786ym6c80f,"Utrecht, NL",Europe/Amsterdam,15T,2.81,2.5,20.0,143.0
+886149687a1464a3,Utrecht,ID087,52.21,4.93,u17900tcm36m,"Utrecht, NL",Europe/Amsterdam,15T,7.384,7.6,43.0,255.0
+e2309c17cbb1f7ac,Utrecht,ID088,52.11,5.08,u1787w74u84d,"Utrecht, NL",Europe/Amsterdam,15T,1.557,1.85,25.0,192.0
+6b9130bd676d60f8,Utrecht,ID089,52.1,5.13,u178ksx83xvj,"Utrecht, NL",Europe/Amsterdam,15T,1.384,1.47,20.0,163.0
+b9ef10c69666f4d6,Utrecht,ID090,52.13,5.05,u178dcvr382f,"Utrecht, NL",Europe/Amsterdam,15T,3.651,2.975,45.0,249.0
+43cb342af0454665,Utrecht,ID091,52.14,5.22,u178wgc1db6p,"Utrecht, NL",Europe/Amsterdam,15T,0.831,0.95,35.0,143.0
+f987c3d7cd70e92b,Utrecht,ID092,52.03,5.53,u15zvzfbdqfz,"Utrecht, NL",Europe/Amsterdam,15T,2.216,2.325,40.0,207.0
+3c4df0b6de4052df,Utrecht,ID093,52.08,5.06,u17870uefx9m,"Utrecht, NL",Europe/Amsterdam,15T,0.397,0.46,25.0,186.0
+200522c48db42b08,Utrecht,ID094,52.11,5.04,u1786wq4b806,"Utrecht, NL",Europe/Amsterdam,15T,3.237,2.84,13.0,245.0
+75bb210a51917919,Utrecht,ID095,52.01,5.04,u15xfsnh0w8q,"Utrecht, NL",Europe/Amsterdam,15T,2.159,2.125,25.0,160.0
+e5303f05c0235454,Utrecht,ID096,52.05,5.23,u178p52m5z68,"Utrecht, NL",Europe/Amsterdam,15T,4.441,4.9,45.0,150.0
+c1ce66676e4faaf2,Utrecht,ID097,52.12,5.41,u17be05mn0hq,"Utrecht, NL",Europe/Amsterdam,15T,1.406,1.82,45.0,185.0
+e7a023ac991d1e31,Utrecht,ID098,52.19,5.42,u17bgkfsz1hu,"Utrecht, NL",Europe/Amsterdam,15T,3.862,3.95,60.0,173.0
+0a046970d8f8598b,Utrecht,ID099,52.1,5.13,u178ksx83xvj,"Utrecht, NL",Europe/Amsterdam,15T,2.62,2.47,25.0,180.0
+b5c296f391f9e47c,Utrecht,ID100,51.94,5.14,u15xkzqu6tvb,"Utrecht, NL",Europe/Amsterdam,15T,6.048,6.625,40.0,192.0
+d271b3d02928965e,Utrecht,ID101,52.2,4.9,u172zw8p432b,"Utrecht, NL",Europe/Amsterdam,15T,3.333,3.3,40.0,180.0
+e91236f6b9f0c765,Utrecht,ID102,52.06,5.2,u178nm4x2z3h,"Utrecht, NL",Europe/Amsterdam,15T,1.304,1.55,30.0,155.0
+818384c36fe4757a,Utrecht,ID103,51.96,5.58,u15zwgp0zqj9,"Utrecht, NL",Europe/Amsterdam,15T,2.948,2.72,42.0,202.0
+ba01e3d0fdd47d91,Utrecht,ID104,52.0,5.22,u15xyf31fyd4,"Utrecht, NL",Europe/Amsterdam,15T,3.775,3.0,45.0,210.0
+74d77073c78b9e92,Utrecht,ID105,52.23,5.12,u179hs0mb9st,"Utrecht, NL",Europe/Amsterdam,15T,1.992,2.6,45.0,207.0
+10bd00e9c81ce2ef,Utrecht,ID106,52.15,5.17,u178ttsev8x7,"Utrecht, NL",Europe/Amsterdam,15T,1.433,1.81,15.0,203.0
+1b021001c1a30d2b,Utrecht,ID107,52.09,5.05,u1786ftq1xbc,"Utrecht, NL",Europe/Amsterdam,15T,2.665,2.55,32.0,180.0
+1b8619267db09f3d,Utrecht,ID108,51.89,5.1,u15xhn39nt5d,"Utrecht, NL",Europe/Amsterdam,15T,1.922,2.2,20.0,135.0
+de456e34135d7602,Utrecht,ID109,52.06,5.24,u178pjpxkz7h,"Utrecht, NL",Europe/Amsterdam,15T,4.94,4.0,44.0,234.0
+dad1f1bbc2171714,Utrecht,ID110,52.2,4.89,u172zq8z1322,"Utrecht, NL",Europe/Amsterdam,15T,2.226,2.2,38.0,180.0
+a38597b64c4cc553,Utrecht,ID111,52.09,4.95,u1782dsqprg9,"Utrecht, NL",Europe/Amsterdam,15T,4.543,4.0,40.0,188.0
+9631cd2d052e15d1,Utrecht,ID112,52.16,5.37,u17bdpqq40dp,"Utrecht, NL",Europe/Amsterdam,15T,1.477,1.55,15.0,210.0
+6cb5b82acfbd4aa4,Utrecht,ID113,52.18,4.84,u172y5h6s1j8,"Utrecht, NL",Europe/Amsterdam,15T,1.992,1.6,14.0,140.0
+ae5ac653f962b4e6,Utrecht,ID114,52.09,5.09,u1787fdqjxg1,"Utrecht, NL",Europe/Amsterdam,15T,2.315,2.9,33.0,264.0
+b72f442eea821f02,Utrecht,ID115,52.11,5.11,u178kq2fz8h4,"Utrecht, NL",Europe/Amsterdam,15T,1.58,1.69,38.0,120.0
+76011b0da07a0e49,Utrecht,ID116,52.2,5.39,u17bfwszh172,"Utrecht, NL",Europe/Amsterdam,15T,1.284,1.65,35.0,190.0
+afd7592f20fac99c,Utrecht,ID117,52.2,5.39,u17bfwszh172,"Utrecht, NL",Europe/Amsterdam,15T,2.127,2.5,35.0,190.0
+b053e5a2a0a703d8,Utrecht,ID118,52.1,5.1,u178kh98qxgt,"Utrecht, NL",Europe/Amsterdam,15T,1.415,1.435,45.0,128.0
+e628b10141441a6f,Utrecht,ID119,52.19,5.4,u17bfuuhv15u,"Utrecht, NL",Europe/Amsterdam,15T,2.145,2.78,38.0,130.0
+cff701a888dd9c9c,Utrecht,ID120,51.97,4.95,u15x8su7pq5t,"Utrecht, NL",Europe/Amsterdam,15T,0.96,1.145,52.0,162.0
+d54047312275e768,Utrecht,ID121,52.16,5.38,u17bdrmw50dz,"Utrecht, NL",Europe/Amsterdam,15T,1.578,1.6,45.0,241.0
+28bbaf64fcee7f44,Utrecht,ID122,52.26,5.25,u179r3wutf5d,"Utrecht, NL",Europe/Amsterdam,15T,0.546,0.51,36.4,187.0
+ae63aa57fce679ea,Utrecht,ID123,52.09,4.95,u1782dsqprg9,"Utrecht, NL",Europe/Amsterdam,15T,2.609,3.0,20.0,158.0
+39918d39a237c624,Utrecht,ID124,52.09,5.12,u178kd8q0xu9,"Utrecht, NL",Europe/Amsterdam,15T,2.345,2.01,21.0,257.0
+7fc246f28bdece10,Utrecht,ID125,52.11,5.1,u178kn3dy85d,"Utrecht, NL",Europe/Amsterdam,15T,2.084,2.15,45.0,218.0
+c889317496d1edfe,Utrecht,ID126,52.11,5.29,u17b2qk4cbjf,"Utrecht, NL",Europe/Amsterdam,15T,2.465,2.53,20.0,175.0
+070b68563d409033,Utrecht,ID127,52.04,5.16,u178j3t6uxng,"Utrecht, NL",Europe/Amsterdam,15T,2.313,1.6,53.0,86.0
+3007624c6b544813,Utrecht,ID128,52.05,5.1,u178h53tnx78,"Utrecht, NL",Europe/Amsterdam,15T,3.456,3.3,15.0,190.0
+79d254095b439b29,Utrecht,ID129,52.15,5.18,u178tvegy8xg,"Utrecht, NL",Europe/Amsterdam,15T,4.529,3.98,30.0,200.0
+c0230da58b305929,Utrecht,ID130,52.1,5.12,u178ks822xut,"Utrecht, NL",Europe/Amsterdam,15T,1.263,1.52,40.0,185.0
+4126f658dc246577,Utrecht,ID131,52.04,5.15,u178j1w4gxn7,"Utrecht, NL",Europe/Amsterdam,15T,0.507,0.49,31.0,160.0
+f2aef1088b521d05,Utrecht,ID132,52.0,5.31,u15zbf69gywf,"Utrecht, NL",Europe/Amsterdam,15T,2.363,3.0,30.0,170.0
+5d7c3aebc80269fd,Utrecht,ID133,52.04,5.17,u178j9sdvxp7,"Utrecht, NL",Europe/Amsterdam,15T,3.216,3.66,45.0,157.0
+d92b1bda16c041d3,Utrecht,ID134,52.08,5.23,u178r0b7gzdt,"Utrecht, NL",Europe/Amsterdam,15T,1.881,1.98,45.0,128.0
+1a32f655c9456eee,Utrecht,ID135,52.11,5.04,u1786wq4b806,"Utrecht, NL",Europe/Amsterdam,15T,3.754,3.34,13.0,245.0
+549754ac193f8607,Utrecht,ID136,52.14,5.01,u178d5b1t2qz,"Utrecht, NL",Europe/Amsterdam,15T,2.643,2.98,40.0,265.0
+fc083e613604ccea,Utrecht,ID137,52.02,5.17,u15xvtuwmwz7,"Utrecht, NL",Europe/Amsterdam,15T,3.877,5.0,35.0,220.0
+8e1202cca7a7c6a3,Utrecht,ID138,52.01,5.19,u15xyh5hpy8q,"Utrecht, NL",Europe/Amsterdam,15T,2.556,3.24,25.0,195.0
+1ab97daeda1ae32d,Utrecht,ID139,52.09,5.16,u178m6tqhxyc,"Utrecht, NL",Europe/Amsterdam,15T,3.398,3.275,45.0,193.0
+99fcb5970ecae760,Utrecht,ID140,52.09,5.03,u17866wwprzc,"Utrecht, NL",Europe/Amsterdam,15T,3.503,3.6,45.0,282.0
+89869efecf4204ce,Utrecht,ID141,52.04,5.16,u178j3t6uxng,"Utrecht, NL",Europe/Amsterdam,15T,3.249,3.9,43.0,135.0
+b2d0fca2ea3c2dad,Utrecht,ID142,52.11,5.02,u1786nr6y2p6,"Utrecht, NL",Europe/Amsterdam,15T,1.245,1.46,20.0,198.0
+d8298c03b2659444,Utrecht,ID143,52.03,5.16,u15xvrv2swyz,"Utrecht, NL",Europe/Amsterdam,15T,1.709,2.125,45.0,185.0
+2bece47f65b2a172,Utrecht,ID144,52.11,5.04,u1786wq4b806,"Utrecht, NL",Europe/Amsterdam,15T,0.46,0.48,20.0,200.0
+10a66416a78ed5cc,Utrecht,ID145,52.1,5.14,u178kuwb6xvv,"Utrecht, NL",Europe/Amsterdam,15T,1.85,2.2,45.0,116.0
+e3fad4c290c60fb8,Utrecht,ID146,52.13,5.22,u178wccp6b64,"Utrecht, NL",Europe/Amsterdam,15T,4.271,4.0,15.0,151.0
+b8c4cd7ba40728b8,Utrecht,ID147,52.19,5.39,u17bfsuuu15k,"Utrecht, NL",Europe/Amsterdam,15T,2.75,3.25,30.0,220.0
+e799677f7213ed40,Utrecht,ID148,52.01,5.43,u15zgs4h0ntq,"Utrecht, NL",Europe/Amsterdam,15T,1.902,2.25,45.0,212.0
+0001953ce171ce70,Utrecht,ID149,52.12,5.42,u17be24tp0hy,"Utrecht, NL",Europe/Amsterdam,15T,3.761,3.0,38.0,195.0
+b980c9a790a0dcd3,Utrecht,ID150,52.1,5.08,u1787se0kxft,"Utrecht, NL",Europe/Amsterdam,15T,2.251,2.78,35.0,188.0
+f0dd827f0f0821fe,Utrecht,ID151,52.07,5.13,u178hxp99xt0,"Utrecht, NL",Europe/Amsterdam,15T,0.969,0.98,33.0,185.0
+04dab90506bf3b7c,Utrecht,ID152,52.02,5.56,u15zytbwmqu7,"Utrecht, NL",Europe/Amsterdam,15T,2.641,3.1,22.0,192.0
+540a37f2e9b3e01d,Utrecht,ID153,52.01,5.43,u15zgs4h0ntq,"Utrecht, NL",Europe/Amsterdam,15T,1.845,2.2,45.0,208.0
+2856a58b236c8a6f,Utrecht,ID154,52.04,5.17,u178j9sdvxp7,"Utrecht, NL",Europe/Amsterdam,15T,3.697,3.51,35.0,172.0
+28294ac5088980ca,Utrecht,ID155,52.19,5.42,u17bgkfsz1hu,"Utrecht, NL",Europe/Amsterdam,15T,2.716,3.1,45.0,174.0
+48600a6c0ecaf4cc,Utrecht,ID156,52.15,5.38,u17bdmteg0dg,"Utrecht, NL",Europe/Amsterdam,15T,1.187,1.29,60.0,197.0
+86d53cfeebf22210,Utrecht,ID157,52.09,5.04,u1786dwn0xb3,"Utrecht, NL",Europe/Amsterdam,15T,4.227,4.38,23.0,185.0
+89f3db59c60df310,Utrecht,ID158,52.08,4.86,u172q8fgypwt,"Utrecht, NL",Europe/Amsterdam,15T,2.313,2.63,15.0,170.0
+cddfaf3ac4400fd2,Utrecht,ID159,52.08,5.32,u17b30cguzxt,"Utrecht, NL",Europe/Amsterdam,15T,0.436,0.5,34.0,158.0
+18a31e815f2ebf94,Utrecht,ID160,52.09,5.13,u178kdxw1xv1,"Utrecht, NL",Europe/Amsterdam,15T,3.163,2.99,30.0,255.0
+01357f3a8206bd40,Utrecht,ID161,52.09,5.26,u178rdwnnzu3,"Utrecht, NL",Europe/Amsterdam,15T,3.746,4.575,45.0,170.0
+ec51bf445b511639,Utrecht,ID162,52.08,5.41,u17b70g7ypsm,"Utrecht, NL",Europe/Amsterdam,15T,2.997,3.3,55.0,100.0
+7c3a22178354f8a4,Utrecht,ID163,52.1,5.1,u178kh98qxgt,"Utrecht, NL",Europe/Amsterdam,15T,2.06,2.17,35.0,190.0
+b19d7d8f04b52b6e,Utrecht,ID164,52.02,5.18,u15xvvgyqwzg,"Utrecht, NL",Europe/Amsterdam,15T,3.155,2.61,35.0,165.0
+cb1b9f260561f486,Utrecht,ID165,52.0,5.55,u15zy633uqef,"Utrecht, NL",Europe/Amsterdam,15T,4.184,4.81,25.0,173.0
+81fbcee412e7ae72,Utrecht,ID166,52.2,4.86,u172ywdzn1q8,"Utrecht, NL",Europe/Amsterdam,15T,3.807,3.9,2.0,180.0
+71864d6f8c33ec22,Utrecht,ID167,52.02,5.03,u15xfmywrqzg,"Utrecht, NL",Europe/Amsterdam,15T,2.226,2.5,45.0,154.0
+639ef174de2be628,Utrecht,ID168,52.0,5.45,u15zu429fnwd,"Utrecht, NL",Europe/Amsterdam,15T,3.0,3.0,30.0,232.0
+90bf064bb2c5fabe,Utrecht,ID169,52.17,5.4,u17bfck0m0gg,"Utrecht, NL",Europe/Amsterdam,15T,1.885,2.2,35.0,185.0
+6a2414566ca870bf,Utrecht,ID170,52.08,5.13,u178k8zecxtj,"Utrecht, NL",Europe/Amsterdam,15T,1.096,1.0,45.0,275.0
+5863acd2b4461281,Utrecht,ID171,52.08,5.11,u178k2bgzxsj,"Utrecht, NL",Europe/Amsterdam,15T,1.499,1.3,43.0,148.0
+784c8101fedf704b,Utrecht,ID172,51.97,5.16,u15xtkv7hwnv,"Utrecht, NL",Europe/Amsterdam,15T,4.919,5.0,45.0,107.0
+9f404683e61b12bc,Utrecht,ID173,52.27,5.17,u179mekwvdpr,"Utrecht, NL",Europe/Amsterdam,15T,1.388,1.75,15.0,235.0
+1fbebb17ad87d8e5,Utrecht,ID174,52.09,5.09,u1787fdqjxg1,"Utrecht, NL",Europe/Amsterdam,15T,1.765,2.0,45.0,273.0
+c45b86b991e409b7,Utrecht,ID175,52.09,5.09,u1787fdqjxg1,"Utrecht, NL",Europe/Amsterdam,15T,1.134,1.22,37.0,87.0
+4f3668803256ca0a,Ausgrid Solar Home,ID1,-33.72,151.11,r652nt6yy0qs,"Sydney, AU",Australia/Sydney,30T,3.78,,,
+4ea98389b8e308ad,Ausgrid Solar Home,ID2,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.62,,,
+a0db7e44cf50389a,Ausgrid Solar Home,ID3,-33.26,151.53,r65fb1hy2yt7,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+8a48751e11d7fa84,Ausgrid Solar Home,ID4,-33.96,151.1,r3gqy3g8tjnj,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+1c776b8605f5178c,Ausgrid Solar Home,ID5,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+a9e4b96f9cf7aec8,Ausgrid Solar Home,ID6,-34.06,151.15,r3gqpx8447bc,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+ed05ee28cf2f0f76,Ausgrid Solar Home,ID7,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,2.16,,,
+d03bc5a8517f2bf9,Ausgrid Solar Home,ID8,-33.72,151.04,r652hvryz06u,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+e889473f0aa65b5e,Ausgrid Solar Home,ID9,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+14abc9d280a7c1ad,Ausgrid Solar Home,ID10,-33.23,151.54,r65fbqsj1zjb,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+96e1cc757e23b2b2,Ausgrid Solar Home,ID11,-33.89,151.27,r3gx4nx2qqp7,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+4779c6c357951392,Ausgrid Solar Home,ID12,-33.97,151.12,r3gqwzfnrjp0,"Sydney, AU",Australia/Sydney,30T,1.04,,,
+e93e54ad3f47fab9,Ausgrid Solar Home,ID13,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,2.22,,,
+74dd44957dceddb4,Ausgrid Solar Home,ID14,-33.23,151.54,r65fbqsj1zjb,"Sydney, AU",Australia/Sydney,30T,1.48,,,
+c9760ed2b6810b4f,Ausgrid Solar Home,ID15,-33.07,151.44,r65ey5g1rc0q,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+3cd7e5c21d71f758,Ausgrid Solar Home,ID16,-33.94,151.11,r3gqyt6vnjqt,"Sydney, AU",Australia/Sydney,30T,3.33,,,
+4f8979401a743a5f,Ausgrid Solar Home,ID17,-34.04,151.12,r3gqqg4nxhp4,"Sydney, AU",Australia/Sydney,30T,1.85,,,
+eff7c188da91009d,Ausgrid Solar Home,ID18,-33.73,151.21,r6580geu82k0,"Sydney, AU",Australia/Sydney,30T,1.57,,,
+55449150cfb4e244,Ausgrid Solar Home,ID19,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+c02d2b714851c8e4,Ausgrid Solar Home,ID20,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.57,,,
+f647de5115b0ae04,Ausgrid Solar Home,ID21,-33.42,151.33,r659gs54ks6w,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+eb4b15f352b9217f,Ausgrid Solar Home,ID22,-33.03,151.59,r65u1e06r18x,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+df180c62e11a206f,Ausgrid Solar Home,ID23,-33.26,151.53,r65fb1hy2yt7,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+ab33858459df2ed8,Ausgrid Solar Home,ID24,-32.93,151.71,r65usjrbg5p4,"Sydney, AU",Australia/Sydney,30T,5.9,,,
+c455a1ee9bf9bdfa,Ausgrid Solar Home,ID25,-32.93,151.64,r65udtkbu556,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+1d452a5f643cb665,Ausgrid Solar Home,ID26,-32.93,151.78,r65utv6bf74f,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+c238cd7bd74f1b31,Ausgrid Solar Home,ID27,-33.79,151.25,r3gxcb8yurqn,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+acaa2c943ab1fd6b,Ausgrid Solar Home,ID28,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+857fe77f6a84d107,Ausgrid Solar Home,ID29,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.7,,,
+f377d8eec048b5f3,Ausgrid Solar Home,ID30,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+d2b4fcaae322bfc0,Ausgrid Solar Home,ID31,-33.89,151.25,r3gx1y8bkqn5,"Sydney, AU",Australia/Sydney,30T,1.53,,,
+93c816950169d91a,Ausgrid Solar Home,ID32,-33.85,151.18,r3gx2jvcmqdk,"Sydney, AU",Australia/Sydney,30T,1.08,,,
+250eac53f6088915,Ausgrid Solar Home,ID33,-32.92,151.75,r65utphgp71n,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+e1921c1cc0994507,Ausgrid Solar Home,ID34,-33.6,151.14,r652z72cc602,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+dfc71a72b650e11b,Ausgrid Solar Home,ID35,-32.96,151.62,r65u6py644dj,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+82bdd2f05fc19aee,Ausgrid Solar Home,ID36,-33.85,151.1,r3grqmg9mnwh,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+d5cd5069c50944c7,Ausgrid Solar Home,ID37,-33.26,151.53,r65fb1hy2yt7,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+a4cffd1acbcca122,Ausgrid Solar Home,ID38,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+01d18234ff385eb4,Ausgrid Solar Home,ID39,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+e0e9db823eccb125,Ausgrid Solar Home,ID40,-33.89,151.16,r3grpwx27q17,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+721febd06dddbd03,Ausgrid Solar Home,ID41,-32.97,151.65,r65u6vupv4ec,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+e5e3186edb29def3,Ausgrid Solar Home,ID42,-33.07,151.44,r65ey5g1rc0q,"Sydney, AU",Australia/Sydney,30T,3.6,,,
+f5b6a07230e1ee76,Ausgrid Solar Home,ID43,-33.93,151.14,r3gqzr0z3m86,"Sydney, AU",Australia/Sydney,30T,1.44,,,
+a0edb41f71ab7369,Ausgrid Solar Home,ID44,-34.02,151.1,r3gqqqgejhq5,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+01d3b5b8070fbf4b,Ausgrid Solar Home,ID45,-33.89,151.23,r3gx1qd26qj5,"Sydney, AU",Australia/Sydney,30T,2.05,,,
+63509d4b17d386a0,Ausgrid Solar Home,ID46,-33.72,151.04,r652hvryz06u,"Sydney, AU",Australia/Sydney,30T,1.36,,,
+1d664f70c26f4b85,Ausgrid Solar Home,ID47,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+c64f80e5d75ad213,Ausgrid Solar Home,ID48,-33.88,151.21,r3gx2b7f8qhp,"Sydney, AU",Australia/Sydney,30T,2.96,,,
+dc01d9096c6a52ae,Ausgrid Solar Home,ID49,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+25cdef0c73390eda,Ausgrid Solar Home,ID50,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+4a5649e9293212e4,Ausgrid Solar Home,ID51,-33.03,151.59,r65u1e06r18x,"Sydney, AU",Australia/Sydney,30T,1.53,,,
+4adaffa0f5214a1b,Ausgrid Solar Home,ID52,-32.96,151.62,r65u6py644dj,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+16956cb8c6456551,Ausgrid Solar Home,ID53,-33.88,151.09,r3grq0k6snjx,"Sydney, AU",Australia/Sydney,30T,1.48,,,
+5c356afe093e9f46,Ausgrid Solar Home,ID54,-33.49,151.4,r659mpq4eew2,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+616a6af53636ae1b,Ausgrid Solar Home,ID55,-33.88,151.0,r3grk06fen0x,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+77397ea699a9a5c5,Ausgrid Solar Home,ID56,-34.04,151.09,r3gqq5hqshjd,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+05af78b79913c91b,Ausgrid Solar Home,ID57,-32.88,151.8,r65uyq3kh7gb,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+01e0b712e29c78ad,Ausgrid Solar Home,ID58,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+7a9c9915c328e1dc,Ausgrid Solar Home,ID59,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,2.8,,,
+948da781df97981a,Ausgrid Solar Home,ID60,-33.9,151.06,r3grjkww1jgz,"Sydney, AU",Australia/Sydney,30T,1.4,,,
+0e92abe49c37a72d,Ausgrid Solar Home,ID61,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+94ead5fc894d7839,Ausgrid Solar Home,ID62,-33.87,151.27,r3gx64pkyqrk,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+a70befa8767667ae,Ausgrid Solar Home,ID63,-33.73,151.21,r6580geu82k0,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+485d4dbca918a1ca,Ausgrid Solar Home,ID64,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+87c5f63aa4a2bd1a,Ausgrid Solar Home,ID65,-33.79,151.25,r3gxcb8yurqn,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+d3ddc02350aa9fe9,Ausgrid Solar Home,ID66,-34.06,151.15,r3gqpx8447bc,"Sydney, AU",Australia/Sydney,30T,1.6,,,
+f419e1ffe47a2875,Ausgrid Solar Home,ID67,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,2.96,,,
+f8c32b079ff9e1c1,Ausgrid Solar Home,ID68,-32.97,151.65,r65u6vupv4ec,"Sydney, AU",Australia/Sydney,30T,1.48,,,
+760aad8d437ce2a1,Ausgrid Solar Home,ID69,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+4d24b5343f180c08,Ausgrid Solar Home,ID70,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+76329581a55b5426,Ausgrid Solar Home,ID71,-33.91,151.16,r3grpdz7gmc6,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+b061aec51d45bb06,Ausgrid Solar Home,ID72,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+593d097f82a8069d,Ausgrid Solar Home,ID73,-32.93,151.71,r65usjrbg5p4,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+2f70423dfb6f2f47,Ausgrid Solar Home,ID74,-33.6,151.14,r652z72cc602,"Sydney, AU",Australia/Sydney,30T,4.04,,,
+05579e8c53666a0f,Ausgrid Solar Home,ID75,-33.49,151.4,r659mpq4eew2,"Sydney, AU",Australia/Sydney,30T,8.0,,,
+5122abc30d9152d0,Ausgrid Solar Home,ID76,-33.79,151.25,r3gxcb8yurqn,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+7647c6058a31ce3b,Ausgrid Solar Home,ID77,-32.96,151.62,r65u6py644dj,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+eed363e0b03787a7,Ausgrid Solar Home,ID78,-33.92,151.25,r3gx1c0csmwn,"Sydney, AU",Australia/Sydney,30T,2.16,,,
+d246635cf62c1ee0,Ausgrid Solar Home,ID79,-33.86,151.17,r3grrgyxhq9b,"Sydney, AU",Australia/Sydney,30T,1.44,,,
+01b0edf27070e6dc,Ausgrid Solar Home,ID80,-33.85,151.1,r3grqmg9mnwh,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+ea2da40879003636,Ausgrid Solar Home,ID81,-33.77,151.22,r3gxch753rsx,"Sydney, AU",Australia/Sydney,30T,1.92,,,
+ccb254a3258f469f,Ausgrid Solar Home,ID82,-33.72,151.14,r652pm2yc22k,"Sydney, AU",Australia/Sydney,30T,3.78,,,
+0c25bd262516be2d,Ausgrid Solar Home,ID83,-33.77,151.22,r3gxch753rsx,"Sydney, AU",Australia/Sydney,30T,3.06,,,
+1b6037a151ec31ab,Ausgrid Solar Home,ID84,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.4,,,
+6b415c773c6500e9,Ausgrid Solar Home,ID85,-32.67,151.04,r65qhuxgrndf,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+3abf2479823f1223,Ausgrid Solar Home,ID86,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+34d029ea9e529e7a,Ausgrid Solar Home,ID87,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+f4eb57dcf1360f23,Ausgrid Solar Home,ID88,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,1.8,,,
+aa49d5733aab6874,Ausgrid Solar Home,ID89,-33.72,151.11,r652nt6yy0qs,"Sydney, AU",Australia/Sydney,30T,1.2,,,
+a621397f08d24b5e,Ausgrid Solar Home,ID90,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+cc5a2292f7b39fa3,Ausgrid Solar Home,ID91,-33.72,151.04,r652hvryz06u,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+7ff4747eb2ca2b37,Ausgrid Solar Home,ID92,-33.9,151.06,r3grjkww1jgz,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+7ad7085f6b223619,Ausgrid Solar Home,ID93,-32.94,151.75,r65ut5kyx6cn,"Sydney, AU",Australia/Sydney,30T,2.3,,,
+a9e661b0f2361151,Ausgrid Solar Home,ID94,-33.76,151.07,r3grvwjvdpu7,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+81d4409321ec103c,Ausgrid Solar Home,ID95,-33.75,151.29,r3gxfxypbxbr,"Sydney, AU",Australia/Sydney,30T,2.8,,,
+04812a76d615d6ca,Ausgrid Solar Home,ID96,-33.81,151.17,r3grxvndkr1y,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+6e3c5aae02bfac98,Ausgrid Solar Home,ID97,-33.79,151.25,r3gxcb8yurqn,"Sydney, AU",Australia/Sydney,30T,2.4,,,
+76f459a59dbd0c9a,Ausgrid Solar Home,ID98,-33.91,151.16,r3grpdz7gmc6,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+8c1e64244f6c2608,Ausgrid Solar Home,ID99,-33.89,151.16,r3grpwx27q17,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+dc905214f497ba57,Ausgrid Solar Home,ID100,-33.75,151.26,r3gxfpbpvryz,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+4354723f1bf043b8,Ausgrid Solar Home,ID101,-33.23,151.54,r65fbqsj1zjb,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+0ed8752866e8c665,Ausgrid Solar Home,ID102,-33.61,151.15,r652z92pd3bu,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+66f29222e982c985,Ausgrid Solar Home,ID103,-32.93,151.71,r65usjrbg5p4,"Sydney, AU",Australia/Sydney,30T,3.0,,,
+ce7a8f6fbc36f23c,Ausgrid Solar Home,ID104,-32.72,151.49,r65tz5x8hvgj,"Sydney, AU",Australia/Sydney,30T,1.48,,,
+02e5f443f57ba5d8,Ausgrid Solar Home,ID105,-33.87,151.1,r3grq65svnqh,"Sydney, AU",Australia/Sydney,30T,1.07,,,
+e095cc1ae5ccb7b5,Ausgrid Solar Home,ID106,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+d26ba47c62648c22,Ausgrid Solar Home,ID107,-33.03,151.66,r65u5556q1sr,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+b6edfa86cf86c383,Ausgrid Solar Home,ID108,-32.94,151.71,r65us5rye4zn,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+7287c9e24864f5c5,Ausgrid Solar Home,ID109,-33.79,151.25,r3gxcb8yurqn,"Sydney, AU",Australia/Sydney,30T,6.2,,,
+c147ce3184a2bdb2,Ausgrid Solar Home,ID110,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,2.8,,,
+2cd1b9dae8e7fb9c,Ausgrid Solar Home,ID111,-32.91,151.77,r65uv8gt3767,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+b5f8955d15b3b183,Ausgrid Solar Home,ID112,-33.75,151.26,r3gxfpbpvryz,"Sydney, AU",Australia/Sydney,30T,1.92,,,
+4c7576344949a418,Ausgrid Solar Home,ID113,-33.85,151.18,r3gx2jvcmqdk,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+bd64545d4dbf6e00,Ausgrid Solar Home,ID114,-33.63,151.06,r652tmye11eg,"Sydney, AU",Australia/Sydney,30T,1.57,,,
+f5671880f544d431,Ausgrid Solar Home,ID115,-33.75,151.26,r3gxfpbpvryz,"Sydney, AU",Australia/Sydney,30T,1.8,,,
+4d9a3c26e90363b7,Ausgrid Solar Home,ID116,-33.89,151.2,r3gx0ws2rq5e,"Sydney, AU",Australia/Sydney,30T,2.5,,,
+a95b82e63d7d2389,Ausgrid Solar Home,ID117,-33.79,151.25,r3gxcb8yurqn,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+b4c4126e5f0e960c,Ausgrid Solar Home,ID118,-33.95,151.07,r3gqvetffjk3,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+a141368c88096358,Ausgrid Solar Home,ID119,-33.03,151.66,r65u5556q1sr,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+e6278a58df30d519,Ausgrid Solar Home,ID120,-33.9,151.14,r3grpk8y1mbr,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+88c82d8c3a5886fc,Ausgrid Solar Home,ID121,-33.03,151.66,r65u5556q1sr,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+c5881fefcf4525c0,Ausgrid Solar Home,ID122,-32.94,151.57,r65u953ysfzw,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+47da2a82ba3ad580,Ausgrid Solar Home,ID123,-33.67,151.12,r652qyd4p1p4,"Sydney, AU",Australia/Sydney,30T,1.53,,,
+393fa6865e7c824b,Ausgrid Solar Home,ID124,-32.94,151.71,r65us5rye4zn,"Sydney, AU",Australia/Sydney,30T,1.2,,,
+fde5d1de2b8698c7,Ausgrid Solar Home,ID125,-33.03,151.66,r65u5556q1sr,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+a0e7e67d7afc5926,Ausgrid Solar Home,ID126,-34.04,151.1,r3gqq75wthn4,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+aa1ad96ac30dfecc,Ausgrid Solar Home,ID127,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+a899704f127384ae,Ausgrid Solar Home,ID128,-33.92,151.17,r3grpcn9sm9y,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+36ef377dd39cd0ec,Ausgrid Solar Home,ID129,-33.98,150.93,r3gqdqpu5uuu,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+3b3296d30252ec27,Ausgrid Solar Home,ID130,-33.23,151.54,r65fbqsj1zjb,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+7bd4aa81235e919d,Ausgrid Solar Home,ID131,-33.83,151.13,r3grx13tbnzt,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+a3c56ffc58daa45e,Ausgrid Solar Home,ID132,-33.75,151.26,r3gxfpbpvryz,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+f57660630966aad5,Ausgrid Solar Home,ID133,-33.03,151.66,r65u5556q1sr,"Sydney, AU",Australia/Sydney,30T,1.48,,,
+be240fad6ce5d176,Ausgrid Solar Home,ID134,-33.72,151.04,r652hvryz06u,"Sydney, AU",Australia/Sydney,30T,1.48,,,
+87445a407ae5b23b,Ausgrid Solar Home,ID135,-33.85,151.1,r3grqmg9mnwh,"Sydney, AU",Australia/Sydney,30T,1.52,,,
+32a466305e47a31a,Ausgrid Solar Home,ID136,-33.7,151.1,r652q35em0wj,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+3b5b586701f35d70,Ausgrid Solar Home,ID137,-33.26,151.53,r65fb1hy2yt7,"Sydney, AU",Australia/Sydney,30T,1.9,,,
+236c4076ea5e4208,Ausgrid Solar Home,ID138,-32.94,151.75,r65ut5kyx6cn,"Sydney, AU",Australia/Sydney,30T,4.0,,,
+4f952fcb9b988ec7,Ausgrid Solar Home,ID139,-33.92,151.21,r3gx0c5c8msn,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+8e0c0cf49c20aed4,Ausgrid Solar Home,ID140,-33.94,151.11,r3gqyt6vnjqt,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+0c9e8fca78eede94,Ausgrid Solar Home,ID141,-33.72,151.04,r652hvryz06u,"Sydney, AU",Australia/Sydney,30T,3.0,,,
+f8afb9c69aaa7eae,Ausgrid Solar Home,ID142,-33.91,151.16,r3grpdz7gmc6,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+9a53346f2f8512f1,Ausgrid Solar Home,ID143,-32.89,151.27,r65sfhx3y7x7,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+8bc23513a6117c37,Ausgrid Solar Home,ID144,-32.93,151.78,r65utv6bf74f,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+07e2b49512e07723,Ausgrid Solar Home,ID145,-33.26,151.53,r65fb1hy2yt7,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+a46b405754d46b5c,Ausgrid Solar Home,ID146,-32.73,151.83,r65vycxjzmv9,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+59ffb4294b5806ed,Ausgrid Solar Home,ID147,-33.72,151.11,r652nt6yy0qs,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+c1bd4b7c4245e7dd,Ausgrid Solar Home,ID148,-32.97,151.65,r65u6vupv4ec,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+2e13b3adbea2dccf,Ausgrid Solar Home,ID149,-33.75,151.26,r3gxfpbpvryz,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+84859cd7d9ca1e13,Ausgrid Solar Home,ID150,-33.93,151.05,r3gqvppr2je6,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+d7b2c287fbe69fc1,Ausgrid Solar Home,ID151,-32.94,151.71,r65us5rye4zn,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+90d494eed199ea6f,Ausgrid Solar Home,ID152,-32.89,151.27,r65sfhx3y7x7,"Sydney, AU",Australia/Sydney,30T,4.2,,,
+f2aa511dea76bc04,Ausgrid Solar Home,ID153,-32.92,151.75,r65utphgp71n,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+45aa9d9eb7e06fde,Ausgrid Solar Home,ID154,-33.75,151.26,r3gxfpbpvryz,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+3a77645f709e725f,Ausgrid Solar Home,ID155,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+ac9368310af43490,Ausgrid Solar Home,ID156,-34.01,151.21,r3gw8bev2kkp,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+fd2f7280a3d3fae2,Ausgrid Solar Home,ID157,-32.94,151.75,r65ut5kyx6cn,"Sydney, AU",Australia/Sydney,30T,9.99,,,
+47be8787431f7c2e,Ausgrid Solar Home,ID158,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,3.0,,,
+f374a4a0fc4da814,Ausgrid Solar Home,ID159,-33.81,151.17,r3grxvndkr1y,"Sydney, AU",Australia/Sydney,30T,2.2,,,
+1116261be690aff9,Ausgrid Solar Home,ID160,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+55663192e4b7e608,Ausgrid Solar Home,ID161,-33.73,151.08,r652jgthe0m0,"Sydney, AU",Australia/Sydney,30T,3.2,,,
+806aad6f019561c2,Ausgrid Solar Home,ID162,-33.85,151.1,r3grqmg9mnwh,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+8b9cd4300ac3ee6d,Ausgrid Solar Home,ID163,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,1.08,,,
+fc973f67cd82d7fc,Ausgrid Solar Home,ID164,-33.92,151.17,r3grpcn9sm9y,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+e27a3571455b1a07,Ausgrid Solar Home,ID165,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+d0fbded4cbabd462,Ausgrid Solar Home,ID166,-33.72,151.14,r652pm2yc22k,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+0782c8bfceddaf03,Ausgrid Solar Home,ID167,-33.43,151.43,r659vf7bnsrf,"Sydney, AU",Australia/Sydney,30T,2.72,,,
+2f7b85634d139a79,Ausgrid Solar Home,ID168,-33.23,151.54,r65fbqsj1zjb,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+746a31f98649b3db,Ausgrid Solar Home,ID169,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+e29aac79e9c243dd,Ausgrid Solar Home,ID170,-32.92,151.73,r65usxn7j70n,"Sydney, AU",Australia/Sydney,30T,1.53,,,
+7b703378c442f78e,Ausgrid Solar Home,ID171,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+513189450cc07f73,Ausgrid Solar Home,ID172,-33.81,151.17,r3grxvndkr1y,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+b464c3e706a4284d,Ausgrid Solar Home,ID173,-33.9,151.14,r3grpk8y1mbr,"Sydney, AU",Australia/Sydney,30T,2.59,,,
+337b37dff0cc129b,Ausgrid Solar Home,ID174,-33.79,151.25,r3gxcb8yurqn,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+acc6bec975c43028,Ausgrid Solar Home,ID175,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+eb0d1d8a244df1aa,Ausgrid Solar Home,ID176,-32.92,151.76,r65utrh7071y,"Sydney, AU",Australia/Sydney,30T,1.75,,,
+ea1e8e0f53cdd373,Ausgrid Solar Home,ID177,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+9d46b2f3efbb5283,Ausgrid Solar Home,ID178,-33.43,151.43,r659vf7bnsrf,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+003ab28018b79b3e,Ausgrid Solar Home,ID179,-33.79,151.25,r3gxcb8yurqn,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+e54f4a8ea510a193,Ausgrid Solar Home,ID180,-33.75,151.23,r3gxcrfrfrvp,"Sydney, AU",Australia/Sydney,30T,1.6,,,
+f1d6ae160d28e71c,Ausgrid Solar Home,ID181,-33.93,151.13,r3gqzp1x2jxd,"Sydney, AU",Australia/Sydney,30T,1.2,,,
+69b2b0927390aff9,Ausgrid Solar Home,ID182,-33.91,151.16,r3grpdz7gmc6,"Sydney, AU",Australia/Sydney,30T,1.53,,,
+fb20ff17e824611a,Ausgrid Solar Home,ID183,-33.79,151.25,r3gxcb8yurqn,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+864afc4684b3efd5,Ausgrid Solar Home,ID184,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+bd84d165f89cb7bb,Ausgrid Solar Home,ID185,-33.78,151.29,r3gxfdw10x87,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+530a5c4627f3f773,Ausgrid Solar Home,ID186,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+c1afefe165805e0b,Ausgrid Solar Home,ID187,-33.85,151.15,r3grrtb16q8u,"Sydney, AU",Australia/Sydney,30T,1.6,,,
+02049e12a33baf19,Ausgrid Solar Home,ID188,-32.94,151.71,r65us5rye4zn,"Sydney, AU",Australia/Sydney,30T,1.48,,,
+3cec75a08b106830,Ausgrid Solar Home,ID189,-33.26,151.53,r65fb1hy2yt7,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+c548c6e120f7f256,Ausgrid Solar Home,ID190,-33.75,151.29,r3gxfxypbxbr,"Sydney, AU",Australia/Sydney,30T,1.4,,,
+ff0ca093c88c1451,Ausgrid Solar Home,ID191,-34.04,151.09,r3gqq5hqshjd,"Sydney, AU",Australia/Sydney,30T,3.24,,,
+efab81b6bb8d6a6e,Ausgrid Solar Home,ID192,-33.92,151.21,r3gx0c5c8msn,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+d7477c2de6fbd2ed,Ausgrid Solar Home,ID193,-33.93,151.14,r3gqzr0z3m86,"Sydney, AU",Australia/Sydney,30T,4.0,,,
+69113059467ebc5c,Ausgrid Solar Home,ID194,-34.05,151.02,r3gqk93km5cy,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+a9d53aa409e9b419,Ausgrid Solar Home,ID195,-33.67,151.12,r652qyd4p1p4,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+d1768e9a66de86b6,Ausgrid Solar Home,ID196,-33.23,151.54,r65fbqsj1zjb,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+8038ad65c0fedbe9,Ausgrid Solar Home,ID197,-33.72,151.11,r652nt6yy0qs,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+d9a4850692cc532f,Ausgrid Solar Home,ID198,-33.72,151.14,r652pm2yc22k,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+9f94d91640ff7c3d,Ausgrid Solar Home,ID199,-33.9,151.06,r3grjkww1jgz,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+0d955da2461f7e2e,Ausgrid Solar Home,ID200,-32.94,151.75,r65ut5kyx6cn,"Sydney, AU",Australia/Sydney,30T,1.7,,,
+c002ecc8916a1c70,Ausgrid Solar Home,ID201,-32.94,151.75,r65ut5kyx6cn,"Sydney, AU",Australia/Sydney,30T,1.75,,,
+3601ead4ac54b442,Ausgrid Solar Home,ID202,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+a00d062d93e246e9,Ausgrid Solar Home,ID203,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+7b99ecbd37fe1b92,Ausgrid Solar Home,ID204,-33.7,151.1,r652q35em0wj,"Sydney, AU",Australia/Sydney,30T,1.58,,,
+4c83a53d3e236f29,Ausgrid Solar Home,ID205,-33.91,151.26,r3gx44b5vmyf,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+546aa0c9fa45571c,Ausgrid Solar Home,ID206,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.9,,,
+18105ef89ee54f8e,Ausgrid Solar Home,ID207,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,2.7,,,
+14cef56dcf4ab681,Ausgrid Solar Home,ID208,-33.75,151.23,r3gxcrfrfrvp,"Sydney, AU",Australia/Sydney,30T,1.44,,,
+6c6d7449accce9d2,Ausgrid Solar Home,ID209,-33.75,151.23,r3gxcrfrfrvp,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+cea43443da8690c9,Ausgrid Solar Home,ID210,-33.67,151.12,r652qyd4p1p4,"Sydney, AU",Australia/Sydney,30T,1.94,,,
+befac1114c876db5,Ausgrid Solar Home,ID211,-32.93,151.64,r65udtkbu556,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+a04947ed54654d75,Ausgrid Solar Home,ID212,-32.89,151.27,r65sfhx3y7x7,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+9e860f1e4ad0adbb,Ausgrid Solar Home,ID213,-34.04,151.12,r3gqqg4nxhp4,"Sydney, AU",Australia/Sydney,30T,1.7,,,
+2a3efe82dd02ab6c,Ausgrid Solar Home,ID214,-32.93,151.64,r65udtkbu556,"Sydney, AU",Australia/Sydney,30T,1.53,,,
+d3f011a5c8f30803,Ausgrid Solar Home,ID215,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+851da28dfde91173,Ausgrid Solar Home,ID216,-33.78,151.24,r3gxcd995rte,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+a695fb0e0496cc67,Ausgrid Solar Home,ID217,-33.91,151.16,r3grpdz7gmc6,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+1edc819d14443d9f,Ausgrid Solar Home,ID218,-33.11,151.5,r65exkwbmbes,"Sydney, AU",Australia/Sydney,30T,1.53,,,
+6f3d327e72c14e6e,Ausgrid Solar Home,ID219,-34.06,151.15,r3gqpx8447bc,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+44caf401a7de7eb5,Ausgrid Solar Home,ID220,-33.88,151.19,r3gx22m4wq4z,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+88b5a9c22b544f87,Ausgrid Solar Home,ID221,-33.73,151.08,r652jgthe0m0,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+23fd9b35856fd7a6,Ausgrid Solar Home,ID222,-32.91,151.75,r65uv0uvr735,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+62d5d6251a15b1c8,Ausgrid Solar Home,ID223,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+df92d7c0b6dfd23b,Ausgrid Solar Home,ID224,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+440a173c86e82041,Ausgrid Solar Home,ID225,-33.49,151.4,r659mpq4eew2,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+17d86d0a6c1f2516,Ausgrid Solar Home,ID226,-33.9,151.06,r3grjkww1jgz,"Sydney, AU",Australia/Sydney,30T,1.53,,,
+d0b107d9ffe5ef15,Ausgrid Solar Home,ID227,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+344c31f781fedcf0,Ausgrid Solar Home,ID228,-33.75,151.23,r3gxcrfrfrvp,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+cf3184ae3b7c7846,Ausgrid Solar Home,ID229,-33.93,151.14,r3gqzr0z3m86,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+4a848284903ec312,Ausgrid Solar Home,ID230,-32.93,151.71,r65usjrbg5p4,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+f25312283399576c,Ausgrid Solar Home,ID231,-32.9,151.58,r65uc69pw52p,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+95403ece7c27fb40,Ausgrid Solar Home,ID232,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+e442f410dcea9f01,Ausgrid Solar Home,ID233,-33.91,151.16,r3grpdz7gmc6,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+8d78da12dd086d20,Ausgrid Solar Home,ID234,-33.92,151.03,r3grhc09wjdq,"Sydney, AU",Australia/Sydney,30T,1.65,,,
+efd3daf2cbe79836,Ausgrid Solar Home,ID235,-33.7,151.1,r652q35em0wj,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+48f0cc2ae303b277,Ausgrid Solar Home,ID236,-33.78,151.29,r3gxfdw10x87,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+acf5c29023568029,Ausgrid Solar Home,ID237,-34.0,151.14,r3gqx62z9k87,"Sydney, AU",Australia/Sydney,30T,1.2,,,
+6f3a5c58432aaf81,Ausgrid Solar Home,ID238,-33.23,151.54,r65fbqsj1zjb,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+6753b12cdd7da73a,Ausgrid Solar Home,ID239,-32.73,152.14,r6hjy18vyvy3,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+42410c1f34d11719,Ausgrid Solar Home,ID240,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+4eaafb9a18f16d9c,Ausgrid Solar Home,ID241,-33.7,151.1,r652q35em0wj,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+768891fd74336f01,Ausgrid Solar Home,ID242,-33.95,151.03,r3gqug8dyj63,"Sydney, AU",Australia/Sydney,30T,1.08,,,
+5b1c37c2466fd5d4,Ausgrid Solar Home,ID243,-33.63,151.06,r652tmye11eg,"Sydney, AU",Australia/Sydney,30T,1.55,,,
+2518c49c95896903,Ausgrid Solar Home,ID244,-33.91,151.16,r3grpdz7gmc6,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+bccd4ddefcaac745,Ausgrid Solar Home,ID245,-33.43,151.43,r659vf7bnsrf,"Sydney, AU",Australia/Sydney,30T,2.06,,,
+2c2eae89422d5b5a,Ausgrid Solar Home,ID246,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.53,,,
+1a09b38872acea4a,Ausgrid Solar Home,ID247,-33.7,151.1,r652q35em0wj,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+7b50a86fbbe9a719,Ausgrid Solar Home,ID248,-33.42,151.33,r659gs54ks6w,"Sydney, AU",Australia/Sydney,30T,5.61,,,
+6ae56e9efc9ff0d8,Ausgrid Solar Home,ID249,-32.72,151.49,r65tz5x8hvgj,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+e347825eac87c6c1,Ausgrid Solar Home,ID250,-33.74,151.01,r652h3f4k01k,"Sydney, AU",Australia/Sydney,30T,1.36,,,
+d382446a7c524170,Ausgrid Solar Home,ID251,-33.88,151.19,r3gx22m4wq4z,"Sydney, AU",Australia/Sydney,30T,1.2,,,
+98550c0edad1c898,Ausgrid Solar Home,ID252,-32.94,151.71,r65us5rye4zn,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+c6b201e708329b05,Ausgrid Solar Home,ID253,-32.93,151.64,r65udtkbu556,"Sydney, AU",Australia/Sydney,30T,2.8,,,
+2a3c51f110abe49f,Ausgrid Solar Home,ID254,-33.72,151.14,r652pm2yc22k,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+ad37dfc213ed241f,Ausgrid Solar Home,ID255,-33.72,151.11,r652nt6yy0qs,"Sydney, AU",Australia/Sydney,30T,2.16,,,
+7f04c294e1964ac0,Ausgrid Solar Home,ID256,-32.94,151.75,r65ut5kyx6cn,"Sydney, AU",Australia/Sydney,30T,4.55,,,
+9949c8cfa07a67d0,Ausgrid Solar Home,ID257,-33.81,151.17,r3grxvndkr1y,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+d3042032082ae9e3,Ausgrid Solar Home,ID258,-33.78,151.24,r3gxcd995rte,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+e6908dbcaf8be3c0,Ausgrid Solar Home,ID259,-32.94,151.71,r65us5rye4zn,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+8952cc4ee0d977d4,Ausgrid Solar Home,ID260,-33.72,151.14,r652pm2yc22k,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+a432054ecdcd0a57,Ausgrid Solar Home,ID261,-32.96,151.62,r65u6py644dj,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+65357db004d6f021,Ausgrid Solar Home,ID262,-33.83,151.24,r3gx993tgqvt,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+7ca6d4cbcc4706b1,Ausgrid Solar Home,ID263,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,2.1,,,
+ec5c030310e280d4,Ausgrid Solar Home,ID264,-33.91,151.0,r3grh4fggjbd,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+b621994ef5bd4a1a,Ausgrid Solar Home,ID265,-32.79,151.45,r65tqqf82ucp,"Sydney, AU",Australia/Sydney,30T,1.48,,,
+a45bb9a3bbed5cb4,Ausgrid Solar Home,ID266,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+8d476d9bbdc73bc5,Ausgrid Solar Home,ID267,-33.24,151.46,r65dyscfcycs,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+3ca4f83144635439,Ausgrid Solar Home,ID268,-34.04,151.1,r3gqq75wthn4,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+a2326cd837a83e12,Ausgrid Solar Home,ID269,-32.93,151.64,r65udtkbu556,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+913f2e93396a46f0,Ausgrid Solar Home,ID270,-33.23,151.54,r65fbqsj1zjb,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+7e46ba8a691fa18e,Ausgrid Solar Home,ID271,-33.49,151.4,r659mpq4eew2,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+8f11da4281a220cb,Ausgrid Solar Home,ID272,-32.92,151.76,r65utrh7071y,"Sydney, AU",Australia/Sydney,30T,1.4,,,
+18ee942bb1a52276,Ausgrid Solar Home,ID273,-32.72,151.49,r65tz5x8hvgj,"Sydney, AU",Australia/Sydney,30T,3.6,,,
+ae96efc0973cc53f,Ausgrid Solar Home,ID274,-33.68,151.22,r6583hepc2uw,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+0554f5c628781b01,Ausgrid Solar Home,ID275,-33.89,151.27,r3gx4nx2qqp7,"Sydney, AU",Australia/Sydney,30T,2.04,,,
+43816549c8c79b83,Ausgrid Solar Home,ID276,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+579995ade55b97d6,Ausgrid Solar Home,ID277,-34.0,151.14,r3gqx62z9k87,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+032a24545e4bd6f7,Ausgrid Solar Home,ID278,-33.85,151.1,r3grqmg9mnwh,"Sydney, AU",Australia/Sydney,30T,2.0,,,
+38e7e7b450c2d597,Ausgrid Solar Home,ID279,-34.05,151.02,r3gqk93km5cy,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+fbc5291022cd2959,Ausgrid Solar Home,ID280,-33.77,151.22,r3gxch753rsx,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+390478cf926c6a65,Ausgrid Solar Home,ID281,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+6b29f773fc81a8b5,Ausgrid Solar Home,ID282,-33.87,151.1,r3grq65svnqh,"Sydney, AU",Australia/Sydney,30T,3.0,,,
+1f0d09bb61999be8,Ausgrid Solar Home,ID283,-33.07,151.44,r65ey5g1rc0q,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+cf80509718a431cc,Ausgrid Solar Home,ID284,-32.73,151.56,r65vbcdtgvyc,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+0a2e50ff69efcd5c,Ausgrid Solar Home,ID285,-32.93,151.71,r65usjrbg5p4,"Sydney, AU",Australia/Sydney,30T,1.57,,,
+1da2da62237470ba,Ausgrid Solar Home,ID286,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+759365b6f50b2b40,Ausgrid Solar Home,ID287,-33.97,151.12,r3gqwzfnrjp0,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+d5c8b7c9b4366c71,Ausgrid Solar Home,ID288,-33.92,151.17,r3grpcn9sm9y,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+cb370ee2ba9b5aa1,Ausgrid Solar Home,ID289,-33.11,151.63,r65gdkt870du,"Sydney, AU",Australia/Sydney,30T,6.0,,,
+deaf87265bd2a2eb,Ausgrid Solar Home,ID290,-32.97,151.65,r65u6vupv4ec,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+7aaea7d015ade738,Ausgrid Solar Home,ID291,-33.96,151.1,r3gqy3g8tjnj,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+71ae7205355e6bbe,Ausgrid Solar Home,ID292,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+229e80ace8ac2b79,Ausgrid Solar Home,ID293,-32.97,151.7,r65ukjbxf4w9,"Sydney, AU",Australia/Sydney,30T,1.05,,,
+0ee6ff59e7e9e337,Ausgrid Solar Home,ID294,-34.04,151.1,r3gqq75wthn4,"Sydney, AU",Australia/Sydney,30T,1.1,,,
+539c573d89b8425d,Ausgrid Solar Home,ID295,-33.72,151.04,r652hvryz06u,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+1add94b15295296f,Ausgrid Solar Home,ID296,-33.77,151.22,r3gxch753rsx,"Sydney, AU",Australia/Sydney,30T,1.08,,,
+d4ecaa0b706d8362,Ausgrid Solar Home,ID297,-33.35,151.47,r65dqbc44v6h,"Sydney, AU",Australia/Sydney,30T,1.5,,,
+8743d377cd2c15e0,Ausgrid Solar Home,ID298,-33.95,151.15,r3gqze84fm2c,"Sydney, AU",Australia/Sydney,30T,1.02,,,
+3f4012c5dc5c7287,Ausgrid Solar Home,ID299,-33.72,151.11,r652nt6yy0qs,"Sydney, AU",Australia/Sydney,30T,1.0,,,
+955b2125c0991ed1,Ausgrid Solar Home,ID300,-33.75,151.23,r3gxcrfrfrvp,"Sydney, AU",Australia/Sydney,30T,3.36,,,
